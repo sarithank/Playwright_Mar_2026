@@ -1,0 +1,121 @@
+<testsuites id="" name="" tests="3" failures="3" skipped="0" errors="0" time="4.439456000000005">
+<testsuite name="login.spec.ts" timestamp="2026-04-19T14:19:48.081Z" hostname="chromium" tests="3" failures="3" skipped="0" time="1.197" errors="0">
+<testcase name="Login Tests › should login successfully with valid credentials" classname="login.spec.ts" time="0.41">
+<failure message="login.spec.ts:10:9 should login successfully with valid credentials" type="FAILURE">
+<![CDATA[  [chromium] › login.spec.ts:10:9 › Login Tests › should login successfully with valid credentials ─
+
+    Error: No .env file found for environment: [object Object]
+
+       at ../config/envLoader.ts:12
+
+      10 |     const found = candidate.find(fs.existsSync);
+      11 |     if (!found) {
+    > 12 |         throw new Error(`No .env file found for environment: ${envName}`);
+         |               ^
+      13 |     }else{
+      14 |         dotenv.config({ path: found });
+      15 |         console.log(`Loaded environment [env] variables from: ${found}`);
+        at loadEnv (/Users/sarithaganaparthi/PLAYWRIGHT_MAR_2026/config/envLoader.ts:12:15)
+        at Object.pageFactory (/Users/sarithaganaparthi/PLAYWRIGHT_MAR_2026/fixtures/fixture.ts:13:16)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/login-Login-Tests-should-l-9c04e-ully-with-valid-credentials-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/login-Login-Tests-should-l-9c04e-ully-with-valid-credentials-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/login-Login-Tests-should-l-9c04e-ully-with-valid-credentials-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/login-Login-Tests-should-l-9c04e-ully-with-valid-credentials-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/login-Login-Tests-should-l-9c04e-ully-with-valid-credentials-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Tests › should show error message with invalid credentials" classname="login.spec.ts" time="0.377">
+<failure message="login.spec.ts:21:9 should show error message with invalid credentials" type="FAILURE">
+<![CDATA[  [chromium] › login.spec.ts:21:9 › Login Tests › should show error message with invalid credentials 
+
+    Error: No .env file found for environment: [object Object]
+
+       at ../config/envLoader.ts:12
+
+      10 |     const found = candidate.find(fs.existsSync);
+      11 |     if (!found) {
+    > 12 |         throw new Error(`No .env file found for environment: ${envName}`);
+         |               ^
+      13 |     }else{
+      14 |         dotenv.config({ path: found });
+      15 |         console.log(`Loaded environment [env] variables from: ${found}`);
+        at loadEnv (/Users/sarithaganaparthi/PLAYWRIGHT_MAR_2026/config/envLoader.ts:12:15)
+        at Object.pageFactory (/Users/sarithaganaparthi/PLAYWRIGHT_MAR_2026/fixtures/fixture.ts:13:16)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Login Tests › should show error message with invalid credentials" classname="login.spec.ts" time="0.41">
+<failure message="login.spec.ts:29:9 should show error message with invalid credentials" type="FAILURE">
+<![CDATA[  [chromium] › login.spec.ts:29:9 › Login Tests › should show error message with invalid credentials 
+
+    Error: No .env file found for environment: [object Object]
+
+       at ../config/envLoader.ts:12
+
+      10 |     const found = candidate.find(fs.existsSync);
+      11 |     if (!found) {
+    > 12 |         throw new Error(`No .env file found for environment: ${envName}`);
+         |               ^
+      13 |     }else{
+      14 |         dotenv.config({ path: found });
+      15 |         console.log(`Loaded environment [env] variables from: ${found}`);
+        at loadEnv (/Users/sarithaganaparthi/PLAYWRIGHT_MAR_2026/config/envLoader.ts:12:15)
+        at Object.pageFactory (/Users/sarithaganaparthi/PLAYWRIGHT_MAR_2026/fixtures/fixture.ts:13:16)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/login-Login-Tests-should-s-91a3b-ge-with-invalid-credentials-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
