@@ -80,4 +80,4 @@ test('sort products by price low to high and verify sorting', async ({ productPa
 
 /// npx playwright test tests/products.spec.ts --project="Google Chrome" --headed --ui
 
-// $nv:ENV_ID="dev"; npx playwright test tests/products.spec.ts --project="Google Chrome" --headed --ui 
+// $env:ENV_ID="dev"; npx playwright test tests/products.spec.ts --project="Google Chrome" --headed --ui 

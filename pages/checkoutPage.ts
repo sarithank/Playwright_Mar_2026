@@ -28,6 +28,10 @@ export class CheckoutPage extends BasePage {
 
        // this.errorMessage = page.locator('.error-message');
     }
+    //check if checkout page is loaded by checking the title
+      async isCheckoutPageDisplayed(): Promise<boolean> {
+        return await this.checkoutTitle.textContent() === 'Checkout: Your Information';
+    }
 
     //fill checkout information
     async fillCheckoutInformation(firstName:string, lastName:string, postalCode:string){
@@ -51,7 +55,7 @@ export class CheckoutPage extends BasePage {
         await this.finishButton.click();  
     }
 
-    //click isOverViewPageDisplayed
+    //click isOverViewPageDisplayed 
     async isOverViewPageDisplayed():Promise<boolean>{
         return this.page.locator('.title').textContent().then(text => text?.trim() === 'Checkout: Overview');
     }
